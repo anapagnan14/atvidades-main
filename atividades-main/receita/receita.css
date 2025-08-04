@@ -1,0 +1,26 @@
+body {
+    background-color: #ffffff;
+}
+
+h1 {
+    color: rgb(0, 0, 0);
+    font-family: arial;
+    text-align: center;
+}
+
+.img {
+    text-align: center;
+}
+
+#lista-ingredientes{
+    color: rgb(28, 216, 75);
+    text-align: center;
+}
+#lista-utensilios{
+    color: blue;
+    text-align: center;
+}
+
+.video {
+    text-align: center;
+}
